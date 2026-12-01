@@ -1,4 +1,4 @@
-omputer Architecture Labs
+Computer Architecture Labs
 
 <p align="center">
 <img src="assets/architecture-banner.png" width="100%" alt="Computer Architecture Banner">
